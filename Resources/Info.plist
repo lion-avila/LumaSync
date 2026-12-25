@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleDisplayName</key>
+    <string>LumaSync</string>
+    <key>CFBundleExecutable</key>
+    <string>LumaSync</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.lumasync.app</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>LumaSync</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.2.0</string>
+    <key>CFBundleVersion</key>
+    <string>3</string>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>com.lumasync.app.url</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>lumasync</string>
+            </array>
+        </dict>
+    </array>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>LumaSync captures your display edges and system audio locally to synchronize your Robobloq monitor backlight in real time.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>LumaSync optionally uses your microphone when Microphone mode is selected for room-reactive music lighting.</string>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>LumaSync listens to your Mac's system audio locally to drive real-time music lighting without recording your screen.</string>
+</dict>
+</plist>

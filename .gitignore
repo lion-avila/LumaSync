@@ -1,0 +1,25 @@
+# Swift Package Manager & build outputs
+.build/
+build/
+.swiftpm/
+Package.resolved
+
+# macOS & Finder
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+DerivedData/
+
+# Large binary source design files (SVGs are tracked instead)
+*.ai
+*.psd
+
+# Local logs & temp files
+*.log
+*.tmp
